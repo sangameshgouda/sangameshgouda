@@ -1,16 +1,24 @@
-## Hi there 👋
+### 👋 Hi, I'm Sangameshgouda
 
-<!--
-**sangameshgouda/sangameshgouda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 MS in Business Analytics @ Golden Gate University, San Francisco  
+- 📊 Focused on Data Science, Machine Learning, and Analytics Engineering  
+- 🧠 Working with Python, SQL, Snowflake, BigQuery, dbt, Looker/Looker Studio  
+- 🤖 Building GenAI and LLM-powered apps (chatbots, data assistants, etc.)  
+- ☁️ Interested in modern data stacks: cloud warehouses, ELT, and real-time insights  
+- 💼 Actively looking for roles: Data Scientist, ML Engineer, Analytics Engineer, Data Analyst  
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, SQL  
+- **Data & ML:** Pandas, NumPy, Scikit-learn, TensorFlow/PyTorch (basics), XGBoost  
+- **Data Warehousing:** Snowflake, BigQuery  
+- **Data Modeling & ELT:** dbt, ETL/ELT pipelines, dimensional modeling  
+- **BI & Reporting:** Looker Studio, Tableau (basics), dashboards & KPIs  
+- **Cloud & Tools:** AWS (S3, basic), Git/GitHub, Streamlit
+
+### 📌 What I'm working on
+
+- 🧮 Credit risk & scoring models  
+- 🏡 Airbnb-style analytics using Snowflake + dbt + Looker  
+- 🤝 GenAI chatbot for e-commerce / Q&A on top of SQL & vector DBs  
+- 🚀 End-to-end portfolio projects that mimic real business problems
